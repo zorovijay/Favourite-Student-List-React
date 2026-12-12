@@ -1,12 +1,8 @@
 import { Routes, Route, Link } from "react-router-dom";
-import { useContext } from "react";
 import StudentList from "./StudentList.jsx";
 import Favourites from "./Favourites.jsx";
-import { StudentContext } from "./StudentContext.jsx";
 
 export default function App() {
-  const { favourites } = useContext(StudentContext);
-
   return (
     <div className="app">
       <nav className="navbar">
